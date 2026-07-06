@@ -1,0 +1,17 @@
+html{
+    font-size: 1.5rem;
+}
+
+.num {
+    padding: 0 0.5rem;
+}
+
+.btn {
+    background-color: rgb(88, 88, 251);
+    padding: 0 1.5rem;
+    color: white;
+}
+
+.btn:hover {
+    background-color: rgb(94, 94, 181);
+}
